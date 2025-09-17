@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sunnyside School</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9fb;
+      color: #333;
+    }
+
+    header {
+      background-color: #1E90FF;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    section {
+      padding: 20px;
+      margin: 15px;
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      padding-bottom: 5px;
+      border-bottom: 2px solid #eee;
+    }
+    #mission h2 {
+      color: #32CD32;
+    }
+
+    #upcoming-events h2 {
+      color: #FFA500;
+    }
+
+    #contact h2 {
+      color: #20B2AA;
+    }
+
+   
+    .highlight {
+      font-weight: bold;
+      color: red;
+    }
+
+   
+    .contact-info a {
+      text-decoration: none;
+      color: #1E90FF;
+      font-weight: bold;
+      position: relative;
+    }
+
+    .contact-info a:hover::after {
+      content: "Click to copy email";
+      position: absolute;
+      left: 0;
+      bottom: -20px;
+      background: #000;
+      color: #fff;
+      padding: 3px 6px;
+      font-size: 12px;
+      border-radius: 4px;
+    }
+
+    
+    #upcoming-events {
+      background-color: #fff;
+    }
+
+    .outdoor {
+      background-color: #f0faff;
+      padding: 5px;
+      border: 1px solid #B0E0E6;
+      border-radius: 5px;
+      margin: 5px 0;
+    }
+
+   
+    .contact-box {
+      background-color: #f8f8f8;
+      border-left: 4px solid #1E90FF;
+      padding: 10px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background: #1E90FF;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Sunnyside School</h1>
+    <p>Learning Today, Leading Tomorrow</p>
+  </header>
+  <section id="mission">
+    <h2>Mission Statement</h2>
+    <p>Our mission is to empower students through holistic education, nurturing their potential in academics, creativity, and values formation.</p>
+  </section>
+  <section id="upcoming-events">
+    <h2>Upcoming Events</h2>
+    <ul>
+      <li data-event-type="indoor"><span class="highlight">Science Fair</span> - June 10</li>
+      <li class="outdoor" data-event-type="outdoor"><i>Event Type: Outdoor</i> – Sports Day, June 20</li>
+      <li class="outdoor" data-event-type="outdoor"><i>Event Type: Outdoor</i> – Art Exhibition, July 5</li>
+    </ul>
+  </section>
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+      <p class="contact-info">
+        Phone: <span>+63 912-345-6789</span><br>
+        Email: <a href="mailto:info@sunnysideschool.edu">info@sunnysideschool.edu</a>
+      </p>
+    </div>
+  </section>
+  <footer>
+    &copy; 2025 Sunnyside School | Designed with ❤️ for the community
+  </footer>
+</body>
+</html>
